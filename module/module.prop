@@ -1,0 +1,6 @@
+id=usbgps_pl2303
+name=USB GPS 注入（PL2303 → 系统 GNSS HAL）
+version=v1.3
+versionCode=4
+author=Achiobe
+description=用户态 usbfs 驱动 PL2303 USB-GPS（UM621N，115200 8N1），解析 NMEA 后由自写 legacy GPS HAL（替换 /vendor/lib64/hw/gps.default.so）直接把真实坐标、速度、航向与卫星状态交给系统 GNSS 框架。无需 LSPosed、无 mock 标记，所有 App（高德/星迹 GNSS 等）原生可见定位与卫星数量。开机自启，适用于无 GPS 硬件的平板/车机。

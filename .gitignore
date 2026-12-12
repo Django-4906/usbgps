@@ -1,0 +1,18 @@
+# 构建产物
+module/usbgpsd
+hal/gps.default.so
+hal/stub/libc.so
+dist/
+*.zip
+!release/*.zip
+
+# 临时/调试
+*.log
+*.tmp
+_tmp/
+__pycache__/
+*.pyc
+
+# 系统垃圾
+.DS_Store
+Thumbs.db

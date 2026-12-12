@@ -1,0 +1,3 @@
+# usbgps: GNSS HAL 读写 /data/vendor/gps 下的定位/卫星数据
+allow mtk_hal_gnss gps_data_file dir { search open read getattr write add_name remove_name create rename }
+allow mtk_hal_gnss gps_data_file file { read write open create getattr setattr append rename unlink map }
